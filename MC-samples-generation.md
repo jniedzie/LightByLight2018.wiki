@@ -2,7 +2,7 @@
 
 In order to keep track of parameters used to generate MC samples, config files are stored in **generatorConfigs** directory.
 
-List of content:
+The following configs were used to generate background and signal MC samples:
 * input_QED.DAT - used with superchic 3.03 to generate QED events
 * slight_QED.in - STARlight v.3.0 config used to produce QED events
 * input_LbL.DAT - used with superchic 3.03 to generate LbL events
