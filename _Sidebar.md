@@ -8,4 +8,5 @@
 * [Calo noise study](https://github.com/jniedzie/LightByLight2018/wiki/Calo-noise-study-with-EmptyBx)
 * [Build analysis toolkit](https://github.com/jniedzie/LightByLight2018/wiki/Building-analysis-toolkit)
 * [Analysis](https://github.com/jniedzie/LightByLight2018/wiki/Analysis)
+  * [QED efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/QED-efficiencies)
   * [LbL efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/LbL-MC-efficiencies)
