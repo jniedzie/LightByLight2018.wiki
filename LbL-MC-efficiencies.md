@@ -1,5 +1,3 @@
-### LbL MC efficiencies
-
 * [Build the analysis toolkit](https://github.com/jniedzie/LightByLight2018/wiki/Building-analysis-toolkit)
 * `cd analysis`
 * open `getEfficienciesLbL.cpp` and set configPath variable if you want to use a config different than the default one (but probably there's no need to do that),
