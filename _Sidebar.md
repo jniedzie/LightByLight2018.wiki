@@ -6,5 +6,6 @@
 * [Egamma regression](https://github.com/jniedzie/LightByLight2018/wiki/Run-the-Egamma-regression)
 * [Check lumi in data](https://github.com/jniedzie/LightByLight2018/wiki/Check-luminosity-in-data)
 * [Calo noise study](https://github.com/jniedzie/LightByLight2018/wiki/Calo-noise-study-with-EmptyBx)
+* [Build analysis toolkit](https://github.com/jniedzie/LightByLight2018/wiki/Building-analysis-toolkit)
 * [Efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/Efficiencies-estimation)
   * [LbL efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/LbL-MC-efficiencies)
