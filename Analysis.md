@@ -1,8 +1,7 @@
 ### Analysis tools
 
 In this chapter, the following topics will be explained:
-* Photon ID plots generation,
-* Electron ID plots generation,
+* [Photon/electron ID plots generation](https://github.com/jniedzie/LightByLight2018/wiki/Photon-and-electron-ID),
 * [QED efficiencies calculation](https://github.com/jniedzie/LightByLight2018/wiki/QED-efficiencies),
 * [LbL efficiencies calculation](https://github.com/jniedzie/LightByLight2018/wiki/LbL-MC-efficiencies)
 
