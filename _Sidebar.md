@@ -7,3 +7,4 @@
 * [Check lumi in data](https://github.com/jniedzie/LightByLight2018/wiki/Check-luminosity-in-data)
 * [Calo noise study](https://github.com/jniedzie/LightByLight2018/wiki/Calo-noise-study-with-EmptyBx)
 * [Efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/Efficiencies-estimation)
+  * [LbL efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/LbL-MC-efficiencies)
