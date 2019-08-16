@@ -1,5 +1,3 @@
-### QED MC efficiencies
-
 Calculation of QED efficiencies covers the following topics:
 * reconstruction and identification efficiency,
 * trigger efficiency,
