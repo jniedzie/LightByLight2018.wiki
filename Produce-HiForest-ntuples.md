@@ -16,8 +16,8 @@
 * provide input file list, each enrty should start with `/store/`,
 * if you don't have crab already set up, run `source /cvmfs/cms.cern.ch/crab3/crab.sh`
 * submit the crab jobs with `crab submit -c crabConfig_xxx.py` 
-* HiForest for EmptyBx events: 
-        * Change dataset name to `/HIEmptyBX/HIRun2018A-27Feb2019-v1/AOD` in crabConfig_data.py and set other variables as before. 
+* **HiForest for EmptyBx events:** 
+        Change dataset name to `/HIEmptyBX/HIRun2018A-27Feb2019-v1/AOD` in crabConfig_data.py and set other variables as before. 
 	```
 	config.General.requestName
 	config.Data.outputPrimaryDataset 
