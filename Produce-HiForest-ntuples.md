@@ -1,4 +1,4 @@
-* Clone HeavyIonsAnalysis, RecoBTag, RecoHI, RecoJets and RecoVertex modules from this repo to CMSSW_10_3_2/src 
+* Clone HeavyIonsAnalysis, RecoBTag, RecoHI, RecoJets and RecoVertex modules from this repo to CMSSW_10_3_4/src 
 * `export SCRAM_ARCH=slc7_amd64_gcc700`
 * Compile them with `scram b -j 16`
 * `cd HeavyIonAnalyis/PhotonAnalysis/test`
