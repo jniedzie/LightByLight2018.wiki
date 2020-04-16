@@ -23,7 +23,7 @@ git fetch origin
 git checkout v8.1.0
 scramv1 b clean; scramv1 b # always make a clean build
 ```
-Once this is done, copy the files from `stat_analysis` in this `LightByLight2018` repository into the CMSSW area we just created (e.g. to `src/HiggsAnalysis/CombinedLimit/test/LightByLight`)
+Once this is done, copy the files from `stat_analysis` in this `LightByLight2018` repository into the CMSSW area we just created (e.g. to `$CMSSW_BASE/src/HiggsAnalysis/CombinedLimit/test/LightByLight`)
 
 ## Using the files for Light-by-light
 ### ALP limits
