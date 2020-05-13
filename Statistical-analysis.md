@@ -52,7 +52,7 @@ Below, each step will be explained.
 1. Mass histograms:
 * in order to produce mass histograms from ntuples, run prepareBasicPlots from `analysis` directory (either locally or on condor),
 * in case you want to get histograms at gen-level for ALPs, use `event_generation/prepareGenLevelALPplots.C`,
-* apply correct staling and put all mass histograms in a single file using `stat_analysis/prepareALPinput.C`.
+* apply correct scaling and put all mass histograms in a single file using `stat_analysis/prepareALPinput.C`.
 * an old 2015 macro preparing such histograms: `macros_2015/prepareInputs_axion.C`.
 
 After performing these steps, you should have `stat_analysis/input_hinvmass.root` file which contains several histograms:
