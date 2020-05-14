@@ -50,36 +50,31 @@ Producing the limits consists of several steps:
 Below, each step will be explained.
 
 1. Mass histograms:
-* in order to produce mass histograms from ntuples, run prepareBasicPlots from `analysis` directory (either locally or on condor),
+* in order to produce mass histograms from ntuples, run `analysis/prepareBasicPlots` (either locally or on condor),
 * in case you want to get histograms at gen-level for ALPs, use `event_generation/prepareGenLevelALPplots.C`,
 * apply correct scaling and put all mass histograms in a single file using `stat_analysis/prepareALPinput.C`.
-* an old 2015 macro preparing such histograms: `macros_2015/prepareInputs_axion.C`.
-
 After performing these steps, you should have `stat_analysis/input_hinvmass.root` file which contains several histograms:
 * data_obs: counts in data (raw counts),
 * lbyl, cep, qed: SM "backgrounds" (names match the process names in the datacard). They correspond to expected counts in data (reco. level), i.e. normalised by their nominal cross section and to the luminosity in data.
-* axionN: same for the axion signal for different masses. For convenience, it could be normalised to a constant dummy cross section (e.g. 1pb): since combine reports results on a signal strength modifier with respect to this cross section, then combine results can directly be interpreted as upper limits on the cross section in pb.
+* axionN: same for the axion signal for different masses. For convenience, it is normalized to a constant dummy cross section (10 pb): since combine reports results on a signal strength modifier with respect to this cross section, then combine results can directly be interpreted as upper limits on the cross section in pb.
 
 2. Combine cards:
-* old 2015 datacards can be found in `datacards_2015/datacard_ged_hinvmass_axionX.txt`,
-* you need to prepare a datacards for each axion sample,
+* datacards can be automatically generated from `input_hinvmass.root` using `stat_analysis/generateDatacards.C` macro - open the macro, set correct input and output paths and run.
 
 3. Running combine:
 * use `stat_analysis/runCombine.sh` and redirect output to a file:
 ```
 ./runCombine.sh > combineOutput.txt
 ```
-* an old script can be found in `macros_2015/limits.sh`.
 
 4. Extract limits on cross section and coupling
-* after getting an output from combine, run `root getLimits.C`,
+* after getting an output from combine, run `root getLimits.C` (remember to set paths in the macro),
 * it will produce two text files: `couplingMassLimits.txt` and `xsecMassLimits.txt`, containing limit on coupling and cross section, respectively, for each mass point.
 
 5. Plot the limits
 * for plotting use `plottingMacros/plotALPlimits.C`,
 * it uses input files from step 4: copy your file (and give them some meaningful names) to `plottingMacros/aFF_data` and `plottingMacros/aBB_data`. Add lines for these files to `graphParams` vector at the top of the macro,
 * notice that this macro takes an argument which determines whether coupling to photons only or to hypercharge as well will be assumed when plotting the limits.
-* old 2015 plotting macro: `marcos_2015/plotLimits_20180605.C`.
 
 ### Significance
 
