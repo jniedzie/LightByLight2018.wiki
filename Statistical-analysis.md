@@ -78,13 +78,23 @@ After performing these steps, you should have `stat_analysis/input_hinvmass.root
 
 ### Significance
 
-#### preparing the inputs
-* counting experiment: see `datacard_ged_counting.txt`... and combine tool documentation.
-* shape (using acoplanarity): see `datacard_ged_hacoplanarity.txt`
-  * this uses `input_hacoplanarity.root` for histograms. Histograms have the same meaning as explained for ALP limits above. See `prepareInput.C` for an example macro making this file.
+Calculating significance is a very similar process to the one described above for limits:
+1. produce acoplanarity histograms for data, MC signal (LbL) and MC backgrounds (QED and CEP),
+2. generate combine cards,
+3. run combine and get values of expected and observed significance.
 
-#### calculating significance
 
-See `stat_analysis/signifs.sh`
+Below, each step will be explained.
 
-This script has many parts and loops because we used to have different photon reco algorithms, different ways to estimate the significance, etc. The most important lines are the ones after EXPECTED and after OBSERVED. 
+1. Acoplanarity histograms:
+* in order to produce acoplanarity histograms from ntuples, run `analysis/prepareBasicPlots` (either locally or on condor),
+* apply correct scaling and put all mass histograms in a single file using `stat_analysis/prepareSignificanceInput.C`.
+After performing these steps, you should have `stat_analysis/input_hacoplanarity.root` file which contains several histograms:
+* data_obs: counts in data (raw counts),
+* lbyl, cep, qed: SM "backgrounds" (names match the process names in the datacard). They correspond to expected counts in data (reco. level), i.e. normalised by their nominal cross section and to the luminosity in data.
+2. Combine cards:
+* datacards can be automatically generated from `input_acoplanarity.root` using `stat_analysis/generateDatacardsSignificance.C` macro - open the macro, set correct input and output paths and run.
+
+3. Running combine:
+* run `stat_analysis/getSignificance.sh` and find significance in the output.
+
