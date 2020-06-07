@@ -12,3 +12,4 @@
   * [QED efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/QED-efficiencies)
   * [LbL efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/LbL-MC-efficiencies)
 * [Statistical analysis](https://github.com/jniedzie/LightByLight2018/wiki/Statistical-analysis)
+* [QED cross section](https://github.com/jniedzie/LightByLight2018/wiki/QED-cross-section)
