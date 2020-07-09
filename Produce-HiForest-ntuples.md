@@ -27,3 +27,10 @@
 	config.Data.outputDatasetTag
 	```
 
+## Pixel track trees from official samples
+* using `analysis/runEventList.cpp`, produce a list of events passing trigger (or some other loose selection, using skimmed trees). We don't need to process the full millions of events of the official samples, only the ones passing some loose selection (e.g. trigger selection).
+* go to a CMSSW release, 10_3_5 (10_3_4 won't work), where our pixel track ntuple code is available.
+* edit `HeavyIonsAnalysis/PhotonAnalysis/test/batch_GSDRntuple_wpixtrk.sh`: check all paths and update them to your needs.
+* edit `HeavyIonsAnalysis/PhotonAnalysis/test/condorConfig_GSDRntuple_wpixtrk.sub`: check all paths and update them to your needs. Do not forget to also update the submit command at the very end: the number of jobs should match the number of events in your event list (number of jobs = (number of events in the list / 4000) + 1).
+* `condor_submit HeavyIonsAnalysis/PhotonAnalysis/test/condorConfig_GSDRntuple_wpixtrk.sub`
+* jobs should take a few hours to run. Only very few should fail, they can be resubmitted "by hand" by forcing a particular number for the "skip" parameter in `condorConfig_GSDRntuple_wpixtrk.sub` instead of `$(ProcId)`.
