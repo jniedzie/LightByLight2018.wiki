@@ -2,4 +2,4 @@
 * To check the lumi: run brilcalc using following command at lxplus
 	*  `export PATH=$HOME/.local/bin:/cvmfs/cms-bril.cern.ch/brilconda/bin:$PATH`
 	*  `pip install --user --upgrade brilws`
-	*  `brilcal -i processedLumis.json`
+	*  `brilcalc lumi --normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_BRIL.json -i processedLumis.json`
