@@ -8,3 +8,8 @@ after setting the crab environment
 
 crab submit -c pickevents_crab.py
 
+Once the CRAB job finishes successfully, you can get the output ROOT file in the craboutput /res directory with following command. 
+
+crab getoutput
+
+
