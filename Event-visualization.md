@@ -1,0 +1,5 @@
+https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookPickEvents
+
+pickevents_diphoton.txt contains run number, lumi section and event number. 
+
+edmPickEvents.py "/HIForward/HIRun2018A-ForLByL-v2/AOD" pickevents_diphoton.txt --crab
