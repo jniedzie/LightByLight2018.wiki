@@ -11,6 +11,7 @@
   * [Photon and electron ID](https://github.com/jniedzie/LightByLight2018/wiki/Photon-and-electron-ID)
   * [QED efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/QED-efficiencies)
   * [Electron efficiencies with TnP](https://github.com/jniedzie/LightByLight2018/wiki/Electron-efficiencies-using-tag-and-probe)
+  * [Photon reco + ID efficiencies with TnP](https://github.com/jniedzie/LightByLight2018/wiki/Photon-reco-and-ID-efficiency)
   * [LbL efficiencies](https://github.com/jniedzie/LightByLight2018/wiki/LbL-MC-efficiencies)
 * [Statistical analysis](https://github.com/jniedzie/LightByLight2018/wiki/Statistical-analysis)
 * [QED cross section](https://github.com/jniedzie/LightByLight2018/wiki/QED-cross-section)
