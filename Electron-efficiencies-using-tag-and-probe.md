@@ -38,4 +38,4 @@ The efficiencies are obtained using the old muon POG tool (there are probably be
   * Replace Data with MC if you want MC
   * there is also a macro for trigger
   * macros for other efficiencies need to be written
-* To draw plots (data and MC together): `root -l -b -q TnPEffDrawPhotonRecoID.C`
+* To draw plots (data and MC together): `root -l -b -q TnPEffDraw.C`
