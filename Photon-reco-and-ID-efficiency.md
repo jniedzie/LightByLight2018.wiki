@@ -31,4 +31,4 @@ To run with Condor on multiple files:
 The efficiencies are obtained using the old muon POG tool (there are probably better ways to do it, but I am using what I know...). It is available [in CMSSW](https://github.com/cms-sw/cmssw/tree/master/PhysicsTools/TagAndProbe). You need to set up a CMSSW release first (e.g. CMSSW_11_1_0 but it can be anything really) and run `cmsenv` there. Then:
 * `cd TnP # from the LightByLight2018 base directory`
 * To run the fits: `cmsRun tp_Ana_photonReco_EG5.py`
-* To draw plots (data and MC together): `root -l -b -q TnPEffDraw.C`
+* To draw plots (data and MC together): `root -l -b -q TnPEffDrawPhotonRecoID.C`
