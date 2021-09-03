@@ -3,4 +3,4 @@
 	*  `export PATH=$HOME/.local/bin:/cvmfs/cms-bril.cern.ch/brilconda/bin:$PATH`
 	*  `pip install --user --upgrade brilws`
 	*  `brilcalc lumi --normtag /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_BRIL.json -i processedLumis.json --hltpath HLT_HIUPC_DoubleEG2_NotMBHF2AND_v1 `
-        *  Luminosity taking into account DoubleEG2 trigger: 1639.214265497 1/mub
+	*  Luminosity taking into account DoubleEG2 trigger: 1639.214265497 1/mub
