@@ -34,8 +34,11 @@ To run with Condor on multiple files:
 ## fitting distributions to get efficiencies
 The efficiencies are obtained using the old muon POG tool (there are probably better ways to do it, but I am using what I know...). It is available [in CMSSW](https://github.com/cms-sw/cmssw/tree/master/PhysicsTools/TagAndProbe). You need to set up a CMSSW release first (e.g. CMSSW_11_1_0 but it can be anything really) and run `cmsenv` there. Then:
 * `cd TnP # from the LightByLight2018 base directory`
-* To run the fits: `cmsRun tp_Ana_reco.py Data`
+* To run the fits for electron Reconstruction + identification efficiency: `cmsRun tp_Ana_recoID_EG3.py Data`
+* To run the fits for electron L1 double EG2 efficiency: `cmsRun tp_Ana_trig_EG5.py Data`
   * Replace Data with MC if you want MC
   * there is also a macro for trigger
   * macros for other efficiencies need to be written
-* To draw plots (data and MC together): `root -l -b -q TnPEffDraw.C`
+  * Use `SCEt` for `tp_Ana_trig_EG5.py` and `pt` for `tp_Ana_recoID_EG3.py` , `abseta`, `pair_mass`, `pair_pt`, `tag_pt` variables in to update the cuts 
+* To draw plots for electron reconstruction + ID (data and MC together): `root -l -b -q TnPEffDraw.C`
+* To draw plots for electron L1 double EG2 (data and MC together): `root -l -b -q TnPEffDraw_trig.C`
