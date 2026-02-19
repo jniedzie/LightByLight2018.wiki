@@ -1,5 +1,7 @@
 **Step 1: Converting private LHE to root file**
+
 `cmsrel CMSSW_10_3_2`
+
 `cd CMSSW_10_3_2/src`
 
 `cmsDriver.py  --eventcontent LHE --customise Configuration/DataProcessing/Utils.addMonitoring --datatier LHE --conditions 103X_upgrade2018_realistic_HI_v11 --beamspot RealisticPbPbCollision2018 --step NONE --scenario HeavyIons --geometry DB:Extended --era Run2_2018 --python_filename HIN-HINPbPbAutumn18pLHE-00009_1_cfg.py --fileout file:HIN-HINPbPbAutumn18pLHE-00009.root --filein "lhe:19093" --number 1516164 --number_out 1516164 --no_exec --mc`
