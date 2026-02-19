@@ -1,3 +1,4 @@
+MC samples reconstruction before low-ET reco was implemented officially in CMSSW
 0. Connect to lxplus6.
 1. Set CMSSW environment, pull modifications in reconstruction, build:
 
