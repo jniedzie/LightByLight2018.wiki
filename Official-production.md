@@ -1,18 +1,20 @@
 **Step 1: Converting private LHE to root file**
 
-`cmsrel CMSSW_10_3_2
- cd CMSSW_10_3_2/src`
+`cmsrel CMSSW_10_3_2`
+
+ `cd CMSSW_10_3_2/src`
 
 `cmsDriver.py  --eventcontent LHE --customise Configuration/DataProcessing/Utils.addMonitoring --datatier LHE --conditions 103X_upgrade2018_realistic_HI_v11 --beamspot RealisticPbPbCollision2018 --step NONE --scenario HeavyIons --geometry DB:Extended --era Run2_2018 --python_filename HIN-HINPbPbAutumn18pLHE-00009_1_cfg.py --fileout file:HIN-HINPbPbAutumn18pLHE-00009.root --filein "lhe:19093" --number 1516164 --number_out 1516164 --no_exec --mc`
 
 `cmsRun HIN-HINPbPbAutumn18pLHE-00009_1_cfg.py`
 
 **Step 2: Convert LHE root files to GEN-SIM**
-cmsrel CMSSW_10_3_5
-cd CMSSW_10_3_5/src
+`cmsrel CMSSW_10_3_5`
+
+`cd CMSSW_10_3_5/src`
 
 # Download fragment from McM
-curl -s -k https://cms-pdmv-prod.web.cern.ch/mcm/public/restapi/requests/get_fragment/HIN-HINPbPbAutumn18GS-00062 --retry 3 --create-dirs -o Configuration/GenProduction/python/HIN-HINPbPbAutumn18GS-00062-fragment.py
+`curl -s -k https://cms-pdmv-prod.web.cern.ch/mcm/public/restapi/requests/get_fragment/HIN-HINPbPbAutumn18GS-00062 --retry 3 --create-dirs -o Configuration/GenProduction/python/HIN-HINPbPbAutumn18GS-00062-fragment.py`
 
 
 # cmsDriver command
