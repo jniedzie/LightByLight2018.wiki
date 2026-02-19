@@ -1,3 +1,5 @@
+The official MC production chain for LbyL signal can be found here. [LbyL](https://cms-pdmv-prod.web.cern.ch/mcm/chained_requests?contains=HIN-HINPbPbAutumn18pLHE-00009&page=0&shown=15)
+
 **Step 1: Converting private LHE to root file**
 
 ```
